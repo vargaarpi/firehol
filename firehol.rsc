@@ -76,7 +76,6 @@
 /ip firewall address-list add list=firehol_level1 address=31.129.49.0/24
 /ip firewall address-list add list=firehol_level1 address=31.217.252.0/24
 /ip firewall address-list add list=firehol_level1 address=31.222.236.0/24
-/ip firewall address-list add list=firehol_level1 address=35.210.205.0/24
 /ip firewall address-list add list=firehol_level1 address=36.0.8.0/21
 /ip firewall address-list add list=firehol_level1 address=36.0.128.0/17
 /ip firewall address-list add list=firehol_level1 address=36.37.32.0/22
@@ -286,7 +285,6 @@
 /ip firewall address-list add list=firehol_level1 address=64.89.160.0/22
 /ip firewall address-list add list=firehol_level1 address=64.92.224.0/20
 /ip firewall address-list add list=firehol_level1 address=64.116.200.0/21
-/ip firewall address-list add list=firehol_level1 address=64.205.72.0/24
 /ip firewall address-list add list=firehol_level1 address=64.205.156.0/22
 /ip firewall address-list add list=firehol_level1 address=64.205.164.0/22
 /ip firewall address-list add list=firehol_level1 address=64.205.172.0/22
@@ -302,6 +300,7 @@
 /ip firewall address-list add list=firehol_level1 address=66.132.195.0/24
 /ip firewall address-list add list=firehol_level1 address=66.198.225.0/24
 /ip firewall address-list add list=firehol_level1 address=67.219.208.0/20
+/ip firewall address-list add list=firehol_level1 address=69.5.169.0/24
 /ip firewall address-list add list=firehol_level1 address=69.33.250.0/23
 /ip firewall address-list add list=firehol_level1 address=69.33.252.0/22
 /ip firewall address-list add list=firehol_level1 address=69.40.207.0/24
@@ -4595,6 +4594,7 @@
 /ip firewall address-list add list=firehol_level1 address=216.93.96.0/19
 /ip firewall address-list add list=firehol_level1 address=216.137.144.0/20
 /ip firewall address-list add list=firehol_level1 address=216.179.128.0/17
+/ip firewall address-list add list=firehol_level1 address=216.180.246.0/24
 /ip firewall address-list add list=firehol_level1 address=216.189.29.0/24
 /ip firewall address-list add list=firehol_level1 address=216.238.36.0/22
 /ip firewall address-list add list=firehol_level1 address=216.250.16.0/20
